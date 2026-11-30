@@ -2,7 +2,7 @@
 
 A reproducible simulation of ant foraging: each ant follows three local rules, yet the colony grows foraging corridors between the nest and food sources. No external data is needed — NumPy and Matplotlib are enough to run it.
 
-![demo](.\output\demo.gif)
+![demo](assets/demo.gif)
 
 ## Overview
 

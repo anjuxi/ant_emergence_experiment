@@ -2,7 +2,7 @@
 
 一个可复现的蚁群觅食仿真：每只蚂蚁只会三条规则，群体却在巢穴和食物之间自己“长”出觅食走廊。项目不依赖任何外部数据，装上 NumPy 和 Matplotlib 就能跑。
 
-![demo](.\output\demo.gif)
+![demo](assets/demo.gif)
 
 ## 项目介绍
 
